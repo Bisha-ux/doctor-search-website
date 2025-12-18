@@ -1,3 +1,18 @@
-# Doctor Search Website
+## Doctor Search Website
 
-MERN stack doctor search application with authentication and admin features.
+A full-stack web application that allows users to search for doctors
+based on specialization, city, and name.
+
+## Tech Stack
+- Frontend: React + Vite
+- Backend: Node.js + Express
+- Database: MongoDB
+
+## Features
+- User registration and login
+- Admin login
+- Admin can add doctors
+- Search doctors using filters
+
+## Project Type
+Internship Project – Full Stack Web Development
